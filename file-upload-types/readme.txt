@@ -1,8 +1,8 @@
 === File Upload Types by WPForms ===
-Contributors: wpforms, smub, jaredatch, slaFFik, kkarpieszuk, kaggdesign
+Contributors: wpforms, smub
 Tags: files, upload, file upload, mime, attachments
 Requires at least: 5.5
-Tested up to: 6.6
+Tested up to: 7.0
 Stable tag: 1.5.0
 Requires PHP: 7.0
 License: GNU General Public License v2.0 or later
