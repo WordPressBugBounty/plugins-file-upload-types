@@ -20,6 +20,9 @@ class Sanitizer {
 		add_action( 'wpforms_ajax_submit_before_processing', [ $this, 'before_wpforms_processing' ] );
 		add_filter( 'wp_handle_sideload_prefilter', [ $this, 'handle_upload' ] );
 		add_filter( 'wp_handle_upload_prefilter', [ $this, 'handle_upload' ] );
+
+		add_filter( 'ext2type', [ $this, 'include_svg' ] );
+		add_filter( 'safe_style_css', [ $this, 'safe_style_css' ] );
 	}
 
 	/**
@@ -81,7 +84,8 @@ class Sanitizer {
 	public function sanitize( string $file, string $file_name ): bool {
 
 		if ( $file_name ) {
-			$wp_filetype = wp_check_filetype_and_ext( $file, $file_name );
+			$wp_filetype        = wp_check_filetype_and_ext( $file, $file_name );
+			$wp_filetype['ext'] = strtolower( (string) ( $wp_filetype['ext'] ?? '' ) );
 
 			if ( ! $this->is_risky( $wp_filetype ) ) {
 				return true;
@@ -103,6 +107,52 @@ class Sanitizer {
 		file_put_contents( $file, $content );
 
 		return true;
+	}
+
+	/**
+	 * Add SVG to wp_get_ext_types results when it's enabled.
+	 *
+	 * @since 1.6.0
+	 *
+	 * @param array|mixed $types Array of allowed file types.
+	 *
+	 * @return array
+	 */
+	public function include_svg( $types ): array {
+
+		$types = (array) $types;
+
+		if ( ! $this->is_svg_allowed() ) {
+			return $types;
+		}
+
+		$types['image'][] = 'svg';
+
+		return $types;
+	}
+
+	/**
+	 * Add allowed CSS properties.
+	 *
+	 * Add 'fill' to the list of allowed CSS properties if SVG is enabled.
+	 *
+	 * @since 1.6.0
+	 *
+	 * @param array|mixed $css CSS properties.
+	 *
+	 * @return array
+	 */
+	public function safe_style_css( $css ): array {
+
+		$css = (array) $css;
+
+		if ( ! $this->is_svg_allowed() ) {
+			return $css;
+		}
+
+		$css[] = 'fill';
+
+		return $css;
 	}
 
 	/**
@@ -141,7 +191,7 @@ class Sanitizer {
 
 		}
 
-		$content = wp_kses( $content, $allowed_tags );
+		$content = wp_kses( (string) substr( $content, strlen( $type_declaration ) ), $allowed_tags );
 		$content = $type_declaration . $content;
 
 		if ( ! $content ) { // Error while removing tags.
@@ -234,5 +284,19 @@ class Sanitizer {
 		}
 
 		return $allowed;
+	}
+
+	/**
+	 * Check if SVG is allowed.
+	 *
+	 * @since 1.6.0
+	 *
+	 * @return bool
+	 */
+	private function is_svg_allowed(): bool {
+
+		$enabled_types = Plugin::get_instance()->enabled_types();
+
+		return isset( $enabled_types['svg'] );
 	}
 }

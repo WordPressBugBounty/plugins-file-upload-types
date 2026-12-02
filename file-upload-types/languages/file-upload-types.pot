@@ -1,35 +1,35 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: File Upload Types 1.5.0\n"
+"Project-Id-Version: File Upload Types 1.6.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/file-upload-types\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2024-10-23T16:27:48+03:00\n"
+"POT-Creation-Date: 2026-12-01T14:14:50+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.10.0\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: file-upload-types\n"
 
 #. Plugin Name of the plugin
-#: D:\Sites\Projects\file-upload-types\file-upload-types.php
+#: file-upload-types.php
 msgid "File Upload Types by WPForms"
 msgstr ""
 
 #. Plugin URI of the plugin
 #. Author URI of the plugin
-#: D:\Sites\Projects\file-upload-types\file-upload-types.php
+#: file-upload-types.php
 msgid "https://wpforms.com"
 msgstr ""
 
 #. Description of the plugin
-#: D:\Sites\Projects\file-upload-types\file-upload-types.php
+#: file-upload-types.php
 msgid "Easily allow WordPress to accept and upload any file type extension or MIME type, including custom file types."
 msgstr ""
 
 #. Author of the plugin
-#: D:\Sites\Projects\file-upload-types\file-upload-types.php
+#: file-upload-types.php
 #: src/Settings.php:675
 msgid "WPForms"
 msgstr ""
@@ -43,7 +43,7 @@ msgstr ""
 msgid "Settings"
 msgstr ""
 
-#: src/Sanitizer.php:65
+#: src/Sanitizer.php:68
 msgid "The SVG file could not be sanitized."
 msgstr ""
 
@@ -75,6 +75,7 @@ msgstr ""
 
 #. translators: %1$s - URL to WordPress Codex page, %2$s - anchor link.
 #: src/Settings.php:232
+#, php-format
 msgid "Below is the list of files types that can be enabled, not including the <a href=\"%1$s\" rel=\"noopener\" target=\"_blank\">files WordPress allows by default</a>. <br>Don't see what you need? No problem, <a href=\"%2$s\" id=\"add-custom-file-types\" rel=\"noopener noreferrer\">add your custom file types</a>."
 msgstr ""
 
@@ -142,6 +143,7 @@ msgstr ""
 
 #. translators: %1$s - opening anchor tag, %2$s - closing anchor tag.
 #: src/Settings.php:437
+#, php-format
 msgid "Please refer %1$shere%2$s for more information."
 msgstr ""
 
@@ -155,6 +157,7 @@ msgstr ""
 
 #. translators: %2$s - Plugin Name.
 #: src/Settings.php:482
+#, php-format
 msgid "Get %2$s"
 msgstr ""
 
@@ -164,6 +167,7 @@ msgstr ""
 
 #. translators: %1$s - Same page; %2$s - Documentation link for multiple types support.
 #: src/Settings.php:605
+#, php-format
 msgid "File Upload Types now supports multiple MIME types for each file extension to improve file upload compatibility! <br/> <strong><a href=\"%1$s\">Enable multiple MIME types support</a> | <a href=\"%2$s\" target=\"_blank\" rel=\"noopener noreferrer\">Learn More</a></strong>"
 msgstr ""
 
@@ -201,6 +205,7 @@ msgstr ""
 
 #. translators: %1$s - WP.org link.
 #: src/Settings.php:718
+#, php-format
 msgid "Please rate <strong>File Upload Types</strong> <a href=\"%1$s\" target=\"_blank\" rel=\"noopener noreferrer\">&#9733;&#9733;&#9733;&#9733;&#9733;</a> on <a href=\"%1$s\" target=\"_blank\" rel=\"noopener noreferrer\">WordPress.org</a> to help us spread the word."
 msgstr ""
 
