@@ -3,7 +3,7 @@ Contributors: wpforms, smub
 Tags: files, upload, file upload, mime, attachments
 Requires at least: 5.5
 Tested up to: 7.0
-Stable tag: 1.6.0
+Stable tag: 1.6.1
 Requires PHP: 7.0
 License: GNU General Public License v2.0 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -81,6 +81,9 @@ Visit <a href="http://www.wpbeginner.com/?utm_source=wprepo&utm_medium=link&utm_
 1. Settings Page
 
 == Changelog ==
+
+= 1.6.1 - 2026-12-21 =
+- Changed: Improved validation and sanitization of uploaded files.
 
 = 1.6.0 - 2026-12-01 =
 - Added: Include svg in images defined with wp_get_ext_types if svg is enabled.
@@ -180,6 +183,14 @@ Some common file types and file extensions that WordPress supports uploading by 
 
 Having problems uploading permitted file types or with a big file upload? Some <a href="https://www.wpbeginner.com/wordpress-hosting/?utm_source=wprepo&utm_medium=link&utm_campaign=fileuploadtypes&utm_content=readme" rel="friend" title="
 WordPress hosting providers">WordPress hosting providers</a> don't allow you to add all file types, even if you add file types to your media file library with the File Upload types plugin. Hosts can also limit the maximum file upload size you can accept.
+
+= Why can't I upload some file types even after I enable them? =
+
+Extensions a web server can execute, such as .php, .phtml, .phar, .cgi, .asp or .jsp, are never accepted. JavaScript files can be uploaded only by users who are allowed to post unfiltered HTML, as in WordPress itself. SVG, HTML and XML files are checked for scripts on upload, and a file that cannot be made safe is rejected.
+
+= Who can change the settings on a multisite network? =
+
+On multisite, only Super Admins can open the File Upload Types settings, because the network decides which file types its sites accept.
 
 = I found a bug, now what? =
 

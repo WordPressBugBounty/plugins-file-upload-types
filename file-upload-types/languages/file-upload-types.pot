@@ -1,218 +1,219 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: File Upload Types 1.6.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/file-upload-types\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-01T14:14:50+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-21T11:39:16+00:00\n"
+"Project-Id-Version: File Upload Types 1.6.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/file-upload-types\n"
 "X-Domain: file-upload-types\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: file-upload-types.php
+#: file-upload-types.php:11
 msgid "File Upload Types by WPForms"
 msgstr ""
 
 #. Plugin URI of the plugin
 #. Author URI of the plugin
-#: file-upload-types.php
+#: file-upload-types.php:12
+#: file-upload-types.php:15
 msgid "https://wpforms.com"
 msgstr ""
 
 #. Description of the plugin
-#: file-upload-types.php
+#: file-upload-types.php:13
 msgid "Easily allow WordPress to accept and upload any file type extension or MIME type, including custom file types."
 msgstr ""
 
 #. Author of the plugin
-#: file-upload-types.php
-#: src/Settings.php:675
+#: file-upload-types.php:14
+#: src/Settings.php:719
 msgid "WPForms"
 msgstr ""
 
-#: src/Plugin.php:97
+#: src/Plugin.php:148
 msgid "File Upload Types Settings"
 msgstr ""
 
-#: src/Plugin.php:98
-#: src/Settings.php:159
+#: src/Plugin.php:149
+#: src/Settings.php:171
 msgid "Settings"
 msgstr ""
 
-#: src/Sanitizer.php:68
-msgid "The SVG file could not be sanitized."
+#: src/Sanitizer.php:433
+msgid "This file may contain unsafe content and cannot be uploaded."
 msgstr ""
 
-#: src/Settings.php:100
+#: src/Settings.php:112
 msgid "Default section can not be deleted."
 msgstr ""
 
-#: src/Settings.php:120
-#: src/Settings.php:134
-#: src/Settings.php:135
+#: src/Settings.php:132
+#: src/Settings.php:146
+#: src/Settings.php:147
 msgid "File Upload Types"
 msgstr ""
 
-#: src/Settings.php:164
+#: src/Settings.php:176
 msgid "Need some help?"
 msgstr ""
 
-#: src/Settings.php:169
+#: src/Settings.php:181
 msgid "View Documentation"
 msgstr ""
 
-#: src/Settings.php:206
+#: src/Settings.php:218
 msgid "Save Settings"
 msgstr ""
 
-#: src/Settings.php:227
+#: src/Settings.php:239
 msgid "Add File Upload Types"
 msgstr ""
 
 #. translators: %1$s - URL to WordPress Codex page, %2$s - anchor link.
-#: src/Settings.php:232
+#: src/Settings.php:244
 #, php-format
 msgid "Below is the list of files types that can be enabled, not including the <a href=\"%1$s\" rel=\"noopener\" target=\"_blank\">files WordPress allows by default</a>. <br>Don't see what you need? No problem, <a href=\"%2$s\" id=\"add-custom-file-types\" rel=\"noopener noreferrer\">add your custom file types</a>."
 msgstr ""
 
-#: src/Settings.php:252
+#: src/Settings.php:264
 msgid "Search File Types"
 msgstr ""
 
-#: src/Settings.php:260
+#: src/Settings.php:272
 msgid "Description"
 msgstr ""
 
-#: src/Settings.php:261
-#: src/Settings.php:384
+#: src/Settings.php:273
+#: src/Settings.php:402
 msgid "MIME Type"
 msgstr ""
 
-#: src/Settings.php:262
-#: src/Settings.php:391
+#: src/Settings.php:274
+#: src/Settings.php:409
 msgid "Extension"
 msgstr ""
 
-#: src/Settings.php:282
+#: src/Settings.php:294
 msgid "ENABLED"
 msgstr ""
 
-#: src/Settings.php:310
+#: src/Settings.php:327
 msgid "AVAILABLE"
 msgstr ""
 
-#: src/Settings.php:355
+#: src/Settings.php:373
 msgid "ADD CUSTOM FILE TYPES"
 msgstr ""
 
-#: src/Settings.php:357
+#: src/Settings.php:375
 msgid "Help"
 msgstr ""
 
-#: src/Settings.php:358
+#: src/Settings.php:376
 msgid "Upload files and have their MIME type detected automatically. Multiple MIME types for a single extension can be separated by a comma."
 msgstr ""
 
-#: src/Settings.php:366
+#: src/Settings.php:384
 msgid "Drop files here or click to select files. You can also </span><a href=\"#\">add file types manually</a>."
 msgstr ""
 
-#: src/Settings.php:377
+#: src/Settings.php:395
 msgid "File Description"
 msgstr ""
 
-#: src/Settings.php:397
+#: src/Settings.php:415
 msgid "Add File Type"
 msgstr ""
 
-#: src/Settings.php:401
+#: src/Settings.php:419
 msgid "Remove File Type"
 msgstr ""
 
-#: src/Settings.php:422
+#: src/Settings.php:440
 msgid "While allowing various file uploads can be convenient, it poses security risks."
 msgstr ""
 
-#: src/Settings.php:429
+#: src/Settings.php:447
 msgid "Enhance your site's security by restricting uploads to specific, safe file types and limiting upload permissions to trusted users only."
 msgstr ""
 
 #. translators: %1$s - opening anchor tag, %2$s - closing anchor tag.
-#: src/Settings.php:437
+#: src/Settings.php:455
 #, php-format
 msgid "Please refer %1$shere%2$s for more information."
 msgstr ""
 
-#: src/Settings.php:454
+#: src/Settings.php:472
 msgid "You might like our other products"
 msgstr ""
 
-#: src/Settings.php:459
+#: src/Settings.php:477
 msgid "File Upload Types is built by the team behind some of the most popular WordPress plugins."
 msgstr ""
 
 #. translators: %2$s - Plugin Name.
-#: src/Settings.php:482
+#: src/Settings.php:500
 #, php-format
 msgid "Get %2$s"
 msgstr ""
 
-#: src/Settings.php:579
+#: src/Settings.php:590
 msgid "Your settings have been saved."
 msgstr ""
 
 #. translators: %1$s - Same page; %2$s - Documentation link for multiple types support.
-#: src/Settings.php:605
+#: src/Settings.php:645
 #, php-format
 msgid "File Upload Types now supports multiple MIME types for each file extension to improve file upload compatibility! <br/> <strong><a href=\"%1$s\">Enable multiple MIME types support</a> | <a href=\"%2$s\" target=\"_blank\" rel=\"noopener noreferrer\">Learn More</a></strong>"
 msgstr ""
 
-#: src/Settings.php:656
+#: src/Settings.php:700
 msgid "Support for multiple MIME types has been enabled."
 msgstr ""
 
-#: src/Settings.php:676
+#: src/Settings.php:720
 msgid "The most beginner friendly WordPress form plugin."
 msgstr ""
 
-#: src/Settings.php:681
+#: src/Settings.php:725
 msgid "WP Mail SMTP"
 msgstr ""
 
-#: src/Settings.php:682
+#: src/Settings.php:726
 msgid "The most popular SMTP and PHP mailer WordPress plugin."
 msgstr ""
 
-#: src/Settings.php:687
+#: src/Settings.php:731
 msgid "SendLayer"
 msgstr ""
 
-#: src/Settings.php:688
+#: src/Settings.php:732
 msgid "An SMTP email delivery service that’s easy and powerful."
 msgstr ""
 
-#: src/Settings.php:693
+#: src/Settings.php:737
 msgid "All In One SEO"
 msgstr ""
 
-#: src/Settings.php:694
+#: src/Settings.php:738
 msgid "The best WordPress SEO plugin and toolkit."
 msgstr ""
 
 #. translators: %1$s - WP.org link.
-#: src/Settings.php:718
+#: src/Settings.php:762
 #, php-format
 msgid "Please rate <strong>File Upload Types</strong> <a href=\"%1$s\" target=\"_blank\" rel=\"noopener noreferrer\">&#9733;&#9733;&#9733;&#9733;&#9733;</a> on <a href=\"%1$s\" target=\"_blank\" rel=\"noopener noreferrer\">WordPress.org</a> to help us spread the word."
 msgstr ""
 
-#: src/Settings.php:769
+#: src/Settings.php:817
 msgid "No file provided."
 msgstr ""
 
-#: src/Settings.php:794
+#: src/Settings.php:842
 msgid "Unable to detect the file MIME type."
 msgstr ""
